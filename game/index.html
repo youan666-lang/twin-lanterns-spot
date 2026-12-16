@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Lanterns — a spot-the-difference hunt</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #1c1830;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #wrap {
+    width: min(1280px, 100vw);
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+    cursor: crosshair;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  p {
+    color: #b9a888;
+    text-align: center;
+    font-style: italic;
+    margin: 10px 0 16px;
+    font-size: 15px;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="stage" width="1280" height="720"></canvas>
+  <p>Two pictures, a handful of small lies. Click either picture where they disagree.</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
